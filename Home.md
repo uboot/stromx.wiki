@@ -1,1 +1,1 @@
-Welcome to the stromx wiki!
+[Stromx wiki on Gitorious](https://gitorious.org/stream/pages/Home)
