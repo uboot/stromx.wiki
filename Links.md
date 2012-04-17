@@ -1,0 +1,7 @@
+* [Wikipedia article on UML class diagrams](http://en.wikipedia.org/wiki/Class_diagram)
+* [Wikipedia article on unit tests](http://en.wikipedia.org/wiki/Unit_testing)
+* [Wikipedia article on cppunit](http://de.wikipedia.org/wiki/CppUnit) (the German version is a little bit more verbose)
+* [git community book](http://book.git-scm.com/)
+* [Pro Git Book](http://progit.org/)
+* [The Boost++ threading library](http://www.boost.org/doc/libs/1_46_1/doc/html/thread.html)
+* [Boost.Python](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/)

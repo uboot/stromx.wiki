@@ -1,0 +1,15 @@
+The references given at the end of the page are an incomplete list of links to software for industrial imaging. They should help the reader to get an impression what software for industrial imaging exists and which problems it tries to solve.
+
+* [Matrox Imaging Library](http://www.matrox.com/imaging/en/products/software/mil/)
+* [Stemmer Common Vision Blox](http://www.commonvisionblox.de/de/pages/service/download.php?file=en_DE-Common-Vision-Blox-CVB-The-Machine-Vision-Operating-System-CVB01-200903.pdf)
+* [MVTec HALCON](http://www.mvtec.com/halcon/)
+* [Cognex](http://www.cognex.com/main.aspx?langtype=1031&locale=de)
+* [Silicon Software Visual Applets](http://www.silicon-software.de/visualapplets.html)
+* [GenICam](http://www.emva.org/cms/index.php?idcat=27)
+* [QVision](http://qvision.sourceforge.net/)
+* [Harpia](http://s2i.das.ufsc.br/harpia/en/home.html)
+* [Adaptive Vision](http://www.adaptive-vision.com/en/)
+* [AutoVISION](http://www.microscan.com/en-us/products/machine-vision-systems/autovision-machine-vision-software.aspx)
+* [intopii](http://intopii.com/into/)
+* [ToolIP](http://www.itwm.fraunhofer.de/toolip)
+* [VisionServer](http://www.visionserverframework.com/)
