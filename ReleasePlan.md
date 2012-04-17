@@ -12,7 +12,7 @@ All features required for version 0.1 have been implemented. It is still possibl
 
 # Further versions #
 
-* GUI: this was moved to the separate project [stromx-studio](http://gitorious.org/stromx-gui)
+* GUI: this was moved to the separate project [stromx-studio](http://github.com/uboot/stromx-studio)
 * basic operator library
 * tree structure for parameters
 * operator descriptions
