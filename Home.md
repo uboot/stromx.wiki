@@ -1,4 +1,4 @@
-**Note:** Because _stromx_ is an (obvious) prerequisite to build [stromx-studio](http://gitorious.org/stromx-gui) the build instructions for both, _stromx_ and _stromx-studio_, can be found in this wiki. When download packages of _stromx_ become available developing _stromx-studio_ without compiling _stromx_ will be possible. At this point the build instructions should also go to separate wikis. 
+**Note:** Because _stromx_ is an (obvious) prerequisite to build [stromx-studio](http://github.com/uboot/stromx-studio) the build instructions for both, _stromx_ and _stromx-studio_, can be found in this wiki. When download packages of _stromx_ become available developing _stromx-studio_ without compiling _stromx_ will be possible. At this point the build instructions should also go to separate wikis. 
 
 ### [[Introduction]]
 A few general words on _stromx_ and _stromx-studio_ and how they are connected.
