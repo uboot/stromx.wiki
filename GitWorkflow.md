@@ -24,23 +24,28 @@ Always change to the source directory before entering any of the following comma
 # Pushing to your remote repository
 
 First, this step has only to be done once for each new local repository:
+
     > git remote set-url --push origin git@gitorious.org:~submarine/stream/submarines-stream.git
 
 Optionally, add, delete or move files:
+
     > git add some_file.txt
     > git mv a_file.txt b_file.txt
     > rm old_file.txt
 
 Commit the changes:
+
     > git commit -a -m"Commit message"
     > git push
 
 # Merging from the main repository
 
 This step has only to be done once for each new local repository:
+
     > git remote add stream git://gitorious.org/stream/stream.git
 
 Merge the changes and push the merge:
+
     > git fetch stream
     > git merge stream/master
     > git push
