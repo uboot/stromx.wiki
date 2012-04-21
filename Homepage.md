@@ -4,3 +4,12 @@ The homepage of the _stromx_ project is currently hosted at github as the projec
 
     > git checkout --track main/gh-pages
 
+Whenever this branch is checked out you can get the current version of the homepage by executing
+
+    > git pull
+
+If _main_ is a pushable remote of your repository (i.e. you have write access to the main repository) you can change the homepage by the following commands:
+
+    > ...change homepage...
+    > git commit -a -m"Change some stuff"
+    > git push
