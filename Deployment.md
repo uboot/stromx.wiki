@@ -6,7 +6,7 @@ The current source code of _stromx_ and _stromx-studio_ can be obtained as expla
 
 # Source archives of tagged versions
 
-It is planned to proved zip files containing the source code of tagged versions at github ([stromx](https://github.com/uboot/stromx) and [stromx-studio](https://github.com/uboot/stromx-studio)) as soon as the first versions are tagged.
+It is planned to provide compressed archives containing the source code of tagged versions at github ([stromx](https://github.com/uboot/stromx) and [stromx-studio](https://github.com/uboot/stromx-studio)) as soon as the first versions are tagged.
 
 # Install packages for major Linux distribution
 
