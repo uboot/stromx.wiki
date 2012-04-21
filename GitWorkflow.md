@@ -1,12 +1,14 @@
 **Note:** For historical reasons the name of the _stromx_ repository is still _stream_. This is reflected in the instructions below.
 
+If you are familiar with _git_ it is obviously okay to use any other git server to host your personal repository and to skip the sections below.
+
 **Note for stromx-studio:** The guide is also applicable for the repository of _stromx-studio_. Again the name of this repository (_stromx-gui_) is different from the name of the current product. To obtain the sources of _stromx-studio_ and commit changes to them simple replace _stream_ by _stromx-gui_ in all instructions below.
+
 
 # Get a personal repository
 
 Create a personal gitorious account and create a remote clone of either the [_stream_](http://gitorious.org/stream) or the [_stromx-gui_](http://gitorious.org/stromx-gui) repositories using the web interface (i.e. the button "Clone repository"). For unknown reasons every user is advised to choose a nickname which is somehow connected to submarines. Replace _submarine_ in the instructions below with your _nickname_.
 
-If you are familiar with _git_ it is obviously okay to use any other git server to host your personal repository and to skip the sections below.
 
 # Clone your repository
 
