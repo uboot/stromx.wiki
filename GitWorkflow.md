@@ -9,11 +9,10 @@
 
 Create a personal github account and create a fork of either the [_stromx_](http://github.com/uboot/stromx) or the [_stromx-studio_](http://github.com/uboot/stromx-studio) repositories using the web interface (i.e. the button "Fork"). For unknown reasons every user is advised to choose a nickname which is somehow connected to submarines. Replace _submarine_ in the instructions below with your _nickname_.
 
+Then clone the fork of the _stromx_ repository on your local computer:
 
-# Clone your repository
-
-    > git clone git@gitorious.org:~submarine/stream/submarines-stream.git
-    > cd submarines-stream
+    > git clone git@github.com:submarine/stromx.git
+    > cd stromx
 
 # Working directory
 
