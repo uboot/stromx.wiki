@@ -9,15 +9,27 @@
 
 Create a personal github account and create a fork of either the [_stromx_](http://github.com/uboot/stromx) or the [_stromx-studio_](http://github.com/uboot/stromx-studio) repositories using the web interface (i.e. the button "Fork"). For unknown reasons every user is advised to choose a nickname which is somehow connected to submarines. Replace _submarine_ in the instructions below with your _nickname_.
 
-Then clone the fork of the _stromx_ repository on your local computer:
+Then create a local clone the fork of the _stromx_ repository on your computer:
 
     > git clone git@github.com:submarine/stromx.git
     > cd stromx
 
+## Any other personal repository
+
+Create an empty local repository on your computer: 
+
+    > mkdir stromx
+    > cd stromx
+    > git init
+
+If you use any other git hosting service (e.g. gitorious etc.) you can now add a (presumably empty) personal remote repository at this service as the remote _origin_ to your local repository:
+
+    > git remote add origin git-ssh-url-to-your-remote-repository
+
 # Working directory
 
 Always change to the source directory before entering any of the following commands
-    > cd src/submarines-stream
+    > cd stromx
 
 # Pulling from your remote repository
     > git pull
