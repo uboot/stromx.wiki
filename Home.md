@@ -15,11 +15,14 @@ A short description of the build process for Linux and Windows.
 ### [[CodingRules]] 
 Coding conventions which should be followed.
 
-### [[ReleasePlan]]
-A (very) short release plan for _stromx_.
-
 ### [[Deployment]]
 A descriptions of the how _stromx_ and _stromx-studio_ can currently be deployed and which possibilities of obtaining and using them are planned in the future.
+
+### [[Homepage]]
+An outline of the planned homepage of the _stromx_ project and a description of the necessary steps to access the web space provided by github.
+
+### [[ReleasePlan]]
+A (very) short release plan for _stromx_.
 
 ### [[Todo]]
 Current list of todos.
