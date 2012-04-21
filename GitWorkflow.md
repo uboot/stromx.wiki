@@ -24,21 +24,19 @@ Create an empty local repository on your computer:
 
 If you use any other git hosting service (e.g. gitorious etc.) you can now add a (presumably empty) personal remote repository at this service as the remote _origin_ to your local repository:
 
-    > git remote add origin git-ssh-url-to-your-remote-repository
+    > git remote add origin git@git-ssh-url-of-your-remote-repository.git
 
 # Working directory
 
 Always change to the source directory before entering any of the following commands
+
     > cd stromx
 
 # Pulling from your remote repository
+
     > git pull
 
 # Pushing to your remote repository
-
-First, this step has only to be done once for each new local repository:
-
-    > git remote set-url --push origin git@gitorious.org:~submarine/stream/submarines-stream.git
 
 Optionally, add, delete or move files:
 
@@ -53,14 +51,14 @@ Commit the changes:
 
 # Merging from the main repository
 
-This step has only to be done once for each new local repository:
+First the main repository must be added as the remote _main_ to your local repository. This step has only to be done once for each new local repository:
 
-    > git remote add stream git://gitorious.org/stream/stream.git
+    > git remote add main git://github.com/uboot/stromx.git
 
 Merge the changes and push the merge:
 
-    > git fetch stream
-    > git merge stream/master
+    > git fetch main
+    > git merge main/master
     > git push
 
 # Pushing to the main repository
