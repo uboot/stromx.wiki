@@ -1,6 +1,4 @@
-**Note:** For historical reasons the name of the _stromx_ repository is still _stream_. This is reflected in the instructions below.
-
-If you are familiar with _git_ it is obviously okay to use any other git server to host your personal repository and to skip the sections below.
+**Note:** For historical reasons the name of the _stromx_ repository is still _stream_. This is reflected in the instructions below. If you are familiar with _git_ it is obviously okay to use any other git server to host your personal repository and to skip the sections below.
 
 **Note for stromx-studio:** The guide is also applicable for the repository of _stromx-studio_. Again the name of this repository (_stromx-gui_) is different from the name of the current product. To obtain the sources of _stromx-studio_ and commit changes to them simple replace _stream_ by _stromx-gui_ in all instructions below.
 
