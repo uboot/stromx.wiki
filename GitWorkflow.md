@@ -36,7 +36,7 @@ Always change to the source directory before entering any of the following comma
 
     > git pull
 
-# Pushing to your remote repository
+# Committing changes and pushing them to your remote repository
 
 Optionally, add, delete or move files:
 
@@ -47,6 +47,9 @@ Optionally, add, delete or move files:
 Commit the changes:
 
     > git commit -a -m"Commit message"
+
+If you want to share the changes or back them up push them to your remote repository: 
+
     > git push
 
 # Merging from the main repository
@@ -55,10 +58,15 @@ First the main repository must be added as the remote _main_ to your local repos
 
     > git remote add main git://github.com/uboot/stromx.git
 
-Merge the changes and push the merge:
+Merge the changes:
 
     > git fetch main
     > git merge main/master
+    > ...resolve any merge conflicts...
+    > git commit -a
+
+As above you can now push the changes to your remote repository using
+
     > git push
 
 # Pushing to the main repository
