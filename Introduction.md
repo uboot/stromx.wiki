@@ -1,3 +1,5 @@
+The _stromx_ project currently consists for two subprojects: _stromx_ and _stromx-studio_.
+
 # stromx
 
 _Stromx_ is a framework for processing of data using a network of connected operators which can be executed in parallel using several threads. It is a shared library, i.e. a _.so_ file on Linux and a _.dll_ file on Windows. It has a C++ API which depends on no other library than the C++ standard libraries. Python bindings exist for a part of its API. _Stromx_ is released under the Apache 2.0 license which basically allows everybody to use it in closed or open source software.
