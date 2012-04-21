@@ -5,6 +5,7 @@ _Stromx_ is a framework for processing of data using a network of connected oper
 The framework is referred to as the _core_ library. The operators which process data are _not_ part of the _core_ library. The _base_ library which is also part of the _stromx_ project contains a couple of simple image processing operators. Technically, the _base_ library and any other operator library which might appear in the future are shared libraries, i.e.  _.so_ or _.dll_ files.
 
 The development of _stromx_ takes place at [github](http://github.com/uboot/stromx).
+
 # stromx-studio
 
 _Stromx-studio_ is an application to create networks of operators which can be executed by _stromx_ using a graphical user interface. It is an executable which links against _stromx_. It is released under the GPL 3 license which is much stricter than the license of _stromx_.
