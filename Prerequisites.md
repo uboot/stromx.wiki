@@ -18,7 +18,7 @@ The recommend tools are mainly for development and design (the UML tool) and are
 * _doxygen_: Download using the package manager of your distribution.
 * _cppunit_: Download using the package manager of your distribution.
 * _libzip_: Download using the package manager of your distribution.
-* _xercesc_: Download using the package manager of your distribution.
+* _xerces-c_: Download using the package manager of your distribution.
 * _python_: Download using the package manager of your distribution.
 
 ## Prerequisites for _stromx-studio_
@@ -43,7 +43,7 @@ The recommend tools are mainly for development and design (the UML tool) and are
 * _opencv_: Download the Windows superpack [here](http://sourceforge.net/projects/opencvlibrary/) and install it to **C:\\\\openv**. Compile it using CMake. It seems to be okay to use the source directory as build directory. It is also okay to delete all unused binaries (like version for x64 if you are working on an x86 machine, android version etc.) which saves a lot of space.
 * _doxygen_: Download [here](http://www.stack.nl/~dimitri/doxygen/download.html#latestsrc) and install.
 * _cppunit_: Download the source [here](http://sourceforge.net/projects/cppunit/) and compile a static library using this [[CppUnitCMake]] file in src/cppunit.
-* _xercesc_: Download the version for your version of Visual Studio [here](http://xerces.apache.org/xerces-c/download.cgi) and unpack.
+* _xerces-c_: Download the version for your version of Visual Studio [here](http://xerces.apache.org/xerces-c/download.cgi) and unpack.
 * _libzip_: The sources of this library can be obtained [here](http://www.nih.at/libzip/). _Libzip_ requires _zlib_ to compile which can be obtained [here](http://zlib.net/). The source packages of both libraries contain CMake files. It is advisable to choose the source directory as build directory in the CMake configuration. Note that even if the complete solutions can not successfully be compiled chances are that the libraries could be build.
 * _python_: Download (version 2.7 has been tested) (here)[http://www.python.org/getit/].
 
