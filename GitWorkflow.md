@@ -63,7 +63,11 @@ Merge the changes and push the merge:
 
 # Pushing to the main repository
 
-This command pushes all pending changes to the main repository (i.e. stream):
+To be able to push to the main repository you have to have write access to _main_. If this is the case you can set the ssh URL of the main repository as the push URL:
 
-    > git push git@gitorious.org:stream/stream.git
+    > git remote set-url main --push git@github.com:uboot/stromx.git
+
+Then this command pushes all pending changes to the main repository (i.e. _main_):
+
+    > git push main
 
