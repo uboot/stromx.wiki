@@ -18,3 +18,4 @@ All features required for version 0.1 have been implemented. It is still possibl
 * operator descriptions
 * input/output descriptions
 * parameter descriptions
+* check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel
