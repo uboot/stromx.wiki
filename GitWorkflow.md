@@ -26,6 +26,8 @@ If you use any other git hosting service (e.g. gitorious etc.) you can now add a
 
     > git remote add origin git@git-ssh-url-of-your-remote-repository.git
 
+Now add the main repository as a remote repository and merge the current version from it as explained below ("Merging from the main repository").
+
 # Working directory
 
 Always change to the source directory before entering any of the following commands
