@@ -1,4 +1,4 @@
-The _stromx_ project currently consists for of subprojects: _stromx_ and _stromx-studio_.
+The _stromx_ project currently consists of two subprojects: _stromx_ and _stromx-studio_.
 
 # stromx
 
