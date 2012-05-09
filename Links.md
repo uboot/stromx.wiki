@@ -5,4 +5,4 @@
 * [Pro Git Book](http://progit.org/)
 * [The Boost++ threading library](http://www.boost.org/doc/libs/1_46_1/doc/html/thread.html)
 * [Boost.Python](http://www.boost.org/doc/libs/1_47_0/libs/python/doc/)
-* [Heise developer: article on GUI testing](http://www.heise.de/developer/artikel/Kriterien-fuer-GUI-Testwerkzeuge-1569050.html)
+* [Heise developer article on GUI testing](http://www.heise.de/developer/artikel/Kriterien-fuer-GUI-Testwerkzeuge-1569050.html)
