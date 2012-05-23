@@ -1,8 +1,8 @@
 # Necessary
 
 * get rid of **InternalException** (maybe also some **WrongOperatorState** exceptions)
-* time out versions of **Operator::setParameter()** and **Operator::getParameter()**
-* time out versions of **ReadAccess::get()** and **WriteAccess::get()**
+* **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
+* **DONE** [time out versions of **ReadAccess::get()** and **WriteAccess::get()**]
 * **DONE** [adding and removing observers is not thread-safe]
 * **DONE** [implement input ordering in threads]
 * **DONE** [implement **XmlReader::readParameters()** and **XmlWriter::writeParameters()**]
