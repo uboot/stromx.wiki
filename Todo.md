@@ -1,6 +1,5 @@
 # Necessary
 
-* get rid of **InternalException** (maybe also some **WrongOperatorState** exceptions)
 * **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
 * **DONE** [time out versions of **ReadAccess::get()** and **WriteAccess::get()**]
 * **DONE** [adding and removing observers is not thread-safe]
