@@ -13,6 +13,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Stemmer Common Vision Blox](http://www.commonvisionblox.de/de/pages/service/download.php?file=en_DE-Common-Vision-Blox-CVB-The-Machine-Vision-Operating-System-CVB01-200903.pdf)
 * [ToolIP](http://www.itwm.fraunhofer.de/toolip)
 * [Silicon Software Visual Applets](http://www.silicon-software.de/visualapplets.html)
+* [VisionApplication](http://codingteam.net/project/visionapplication)
 * [VisionServer](http://www.visionserverframework.com/)
 
 \* open source license
