@@ -2,11 +2,11 @@ The references given at the end of the page are an incomplete list of links to s
 
 * [Adaptive Vision](http://www.adaptive-vision.com/en/)
 * [AutoVISION](http://www.microscan.com/en-us/products/machine-vision-systems/autovision-machine-vision-software.aspx)
-* [Charon Suite](http://sourceforge.net/apps/trac/charon-suite/)
+* [Charon Suite*](http://sourceforge.net/apps/trac/charon-suite/)
 * [Cognex](http://www.cognex.com/main.aspx?langtype=1031&locale=de)
 * [GenICam](http://www.emva.org/cms/index.php?idcat=27)
-* [Harpia](http://s2i.das.ufsc.br/harpia/en/home.html)
-* [intopii](http://intopii.com/into/)
+* [Harpia*](http://s2i.das.ufsc.br/harpia/en/home.html)
+* [intopii*](http://intopii.com/into/)
 * [Matrox Imaging Library](http://www.matrox.com/imaging/en/products/software/mil/)
 * [MVTec HALCON](http://www.mvtec.com/halcon/)
 * [QVision](http://qvision.sourceforge.net/)
@@ -14,3 +14,5 @@ The references given at the end of the page are an incomplete list of links to s
 * [ToolIP](http://www.itwm.fraunhofer.de/toolip)
 * [Silicon Software Visual Applets](http://www.silicon-software.de/visualapplets.html)
 * [VisionServer](http://www.visionserverframework.com/)
+
+\* open source license
