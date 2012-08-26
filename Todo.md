@@ -31,6 +31,8 @@
 * **DONE** [remove connections in **Network::removeOperator()**]
 
 # Nice to have
+* GUI for Windows installer
+* Caching of operator documentation
 * **DONE** [framework for operator tests]
 * **DONE** [build on Windows]
 * **DONE** [**Stream::halt()** to temporarily halt an active stream]
@@ -38,8 +40,6 @@
 * **DONE** [image processing example]
 * **DONE** [Windows installer using [WiX](http://wix.sourceforge.net/)]
 * **DONE** [Description of operators]
-* GUI for Windows installer
-* Caching of operator documentation
 
 # Ideas
 * check for corresponding data types in **InputNode::connect()**. Update: this would make generic operators such as **Queue** hard to implement
