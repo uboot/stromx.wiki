@@ -35,8 +35,10 @@
 * **DONE** [**Stream::halt()** to temporarily halt an active stream]
 * **DONE** [possibility to receive messages when data arrives at an operator input or output]
 * **DONE** [image processing example]
-* Windows installer using [WiX](http://wix.sourceforge.net/)
-* Description of operators
+* **DONE** [Windows installer using [WiX](http://wix.sourceforge.net/)]
+* **DONE** [Description of operators]
+* Windows installer _with_ GUI
+* Caching of operator documentation
 
 # Ideas
 * check for corresponding data types in **InputNode::connect()**. Update: this would make generic operators such as **Queue** hard to implement
