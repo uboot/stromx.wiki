@@ -1,5 +1,6 @@
 # Necessary
 
+* implement Camera operator based on _OpenCV_
 * **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
 * **DONE** [time out versions of **ReadAccess::get()** and **WriteAccess::get()**]
 * **DONE** [adding and removing observers is not thread-safe]
@@ -37,7 +38,7 @@
 * **DONE** [image processing example]
 * **DONE** [Windows installer using [WiX](http://wix.sourceforge.net/)]
 * **DONE** [Description of operators]
-* Windows installer _with_ GUI
+* GUI for Windows installer
 * Caching of operator documentation
 
 # Ideas
