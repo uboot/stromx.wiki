@@ -1,4 +1,4 @@
-# Access the web space
+## Access the web space
 
 The homepage of the _stromx_ project is currently hosted at github as the project homepage of the _stromx_ main repository. It is in fact located in the branch _gh-pages_ of the repository. Assuming that you have added the _stromx_ main repository as a remote to your local repository you can access this branch as follows:
 
@@ -14,4 +14,4 @@ If _main_ is a pushable remote of your repository (i.e. you have write access to
     > git commit -a -m"Change some stuff"
     > git push
 
-# Outline
+## Outline
