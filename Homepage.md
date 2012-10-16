@@ -21,4 +21,4 @@ If _main_ is a pushable remote of your repository (i.e. you have write access to
 * Videos: tutorial videos, host at YouTube
 * Binaries: link to build service, launchpad, download area
 * Support: link to mailing list
-* Sources, build, contribute
+* Sources, build, contribute: link to wiki
