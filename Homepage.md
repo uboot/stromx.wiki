@@ -17,7 +17,7 @@ If _main_ is a pushable remote of your repository (i.e. you have write access to
 ## Outline
 
 * Title page: "stromx: an open source solution for industrial vision", large section of a screenshot, explanation of the framework, mention licenses (only project with a permissive runtime license)
-* Screenshots: stromx-studio (several streams + observer windows), XML stream, Python script in spyder
+* Screenshots: stromx-studio (several streams + observer windows); XML stream, C++ file, Python script in cool editor
 * Videos: tutorial videos, host at YouTube
 * Binaries: link to build service, launchpad, download area
 * Support: link to mailing list
