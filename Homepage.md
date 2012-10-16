@@ -15,3 +15,6 @@ If _main_ is a pushable remote of your repository (i.e. you have write access to
     > git push
 
 ## Outline
+
+* Title page: "stromx: an open source solution for industrial vision"
+* Screenshots: stromx-studio (several streams + observer windows), XML stream, Python script in spyder
