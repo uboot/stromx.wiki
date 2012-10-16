@@ -13,3 +13,5 @@ If _main_ is a pushable remote of your repository (i.e. you have write access to
     > ...change homepage...
     > git commit -a -m"Change some stuff"
     > git push
+
+# Outline
