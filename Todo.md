@@ -33,7 +33,6 @@
 
 # Nice to have
 * GUI for Windows installer
-* Caching of operator documentation
 * **DONE** [framework for operator tests]
 * **DONE** [build on Windows]
 * **DONE** [**Stream::halt()** to temporarily halt an active stream]
