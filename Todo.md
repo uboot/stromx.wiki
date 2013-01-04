@@ -1,6 +1,7 @@
 # Necessary
 
-* implement documentation cache
+* Step property in **NumericParameter**
+* specify documentation format
 * implement Camera operator based on _OpenCV_
 * **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
 * **DONE** [time out versions of **ReadAccess::get()** and **WriteAccess::get()**]
