@@ -15,5 +15,6 @@ The references given at the end of the page are an incomplete list of links to s
 * [Silicon Software Visual Applets](http://www.silicon-software.de/visualapplets.html)
 * [VisionApplication*](http://codingteam.net/project/visionapplication)
 * [VisionServer](http://www.visionserverframework.com/)
+* [Vision2u](http://vision2u.de/index_en.html)
 
 \* open source license
