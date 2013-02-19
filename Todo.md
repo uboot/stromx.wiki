@@ -1,8 +1,8 @@
 # Necessary
 
-* Step property in **NumericParameter**
 * specify documentation format
-* implement Camera operator based on _OpenCV_
+* **DONE** [Step property in **NumericParameter**]
+* **DONE** [implement Camera operator based on _OpenCV_]
 * **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
 * **DONE** [time out versions of **ReadAccess::get()** and **WriteAccess::get()**]
 * **DONE** [adding and removing observers is not thread-safe]
