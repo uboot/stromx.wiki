@@ -10,7 +10,7 @@ It is planned to provide compressed archives containing the source code of tagge
 
 # Install packages for major Linux distribution
 
-Very first packages for _OpenSUSE_ can be found [here](https://build.opensuse.org/project/show?project=home%3Amatzfuchs). It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available there.
+Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?project=home%3Amatzfuchs) and [_Ubuntu_](https://launchpad.net/~stromx-developers/+archive/packages) exist. It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available there.
 
 # Windows installer
 
