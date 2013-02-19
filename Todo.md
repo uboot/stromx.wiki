@@ -1,6 +1,7 @@
 # Necessary
 
 * specify documentation format
+* document ownership in operator and stream interface
 * **DONE** [Step property in **NumericParameter**]
 * **DONE** [implement Camera operator based on _OpenCV_]
 * **DONE** [time out versions of **Operator::setParameter()** and **Operator::getParameter()**]
