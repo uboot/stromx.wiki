@@ -14,7 +14,7 @@ Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?pro
 
 The packages on Launchpad are rebuild automatically rebuilt when the sources in the git repository change. To trigger a rebuild on openSUSE Build Service use the following command:
 
-`osc rebuild home:matzfuchs --all`
+    > osc rebuild home:matzfuchs --all
 
 # Windows installer
 
