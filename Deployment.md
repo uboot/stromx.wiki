@@ -12,6 +12,10 @@ It is planned to provide compressed archives containing the source code of tagge
 
 Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?project=home%3Amatzfuchs) and [_Ubuntu_](https://launchpad.net/~stromx-developers/+archive/packages) exist. It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available there.
 
+The packages on Launchpad are rebuild automatically rebuilt when the sources in the git repository change. To trigger a rebuild on openSUSE Build Service use the following command:
+
+`osc rebuild home:matzfuchs --all`
+
 # Windows installer
 
 In the long run Windows installer packages for both for tagged versions of _stromx_ and _stromx-studio_ should be available at github. It should also be possible to build these installers from the sources with as little prerequisites as possible such that frequent building and testing of Windows versions becomes feasible. However, as building on Windows is currently problematic the following steps are proposed:
