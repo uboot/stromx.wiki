@@ -10,12 +10,14 @@ It is planned to provide compressed archives containing the source code of tagge
 
 # Install packages for major Linux distribution
 
-Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?project=home%3Amatzfuchs) and [_Ubuntu_](https://launchpad.net/~stromx-developers/+archive/packages) exist. It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available there.
+Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?project=home%3Amatzfuchs) and [_Ubuntu_](https://launchpad.net/~stromx-developers/+archive/packages) exist. It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available.
 
 The packages on Launchpad are rebuild automatically rebuilt when the sources in the git repository change. To trigger a source update and a rebuild on openSUSE Build Service use the following command:
 
     > osc service remoterun home:matzfuchs stromx
     > osc service remoterun home:matzfuchs stromx-studio
+
+For packages which are built from a source version other than the git master a Debian source package has to be uploaded manually to Launchpad. This is explained in [[LaunchpadSourcePackage]].
 
 # Windows installer
 
