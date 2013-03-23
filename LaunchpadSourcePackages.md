@@ -28,6 +28,8 @@ To create a package from local source code on Launchpad a Debian source package 
 
     > debuild -S
 
+* Edit debian/changelog:
+
 * Upload the source package to Launchpad:
 
     > dput ppa:stromx-developers/stromx-stable stromx_0.1.0rc1ubuntu1_source.changes
