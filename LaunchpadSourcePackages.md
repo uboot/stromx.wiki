@@ -1,9 +1,10 @@
 To create a package from local source code on Launchpad a Debian source package has to be created and submitted to Launchpad.
 
-# Create an OpenPGP key
+# Create an OpenPGP key and submit it
 
 * Open the application "Passwords and Keys".
-* Choose **File -> New** and create a new ""
+* Choose **File -> New** and create a new "PGP Key". Note that the e-mail address for the key must be the same one as in the changelog of the package, i.e. it will publicly visible.
+* Choose **Remote -> Sync and Publish Keys...** to sync the new key with the Ubuntu server (hkp://keyserver.ubuntu.com).
 
 # Submit the key to Launchpad
 
