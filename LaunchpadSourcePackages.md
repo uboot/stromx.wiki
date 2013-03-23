@@ -8,6 +8,11 @@ To create a package from local source code on Launchpad a Debian source package 
 
 # Submit the key to Launchpad
 
+* Wait a couple of minutes to make sure your key is available at the Ubuntu server.
+* Login into Launchpad.
+* 
+* Paste the fingerprint of the new OpenPGP key into the field and push "Import key". You can get the fingerprint from the details of your key "My Personal Keys" in "Passwords and Keys".
+
 # Get the source code
 
 * Download source code of the branch "0.1.x" from Github as a *.zip or *.tar.gz archive.
