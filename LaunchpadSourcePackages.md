@@ -33,7 +33,7 @@ To create a package from local source code on Launchpad a Debian source package 
 
     > debuild -S
 
-* Move one directory:
+* Move one directory up:
 
     > cd ..
 
