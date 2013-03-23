@@ -30,4 +30,4 @@ To create a package from local source code on Launchpad a Debian source package 
 * Move up one directory and upload the source package to Launchpad:
 
     > cd ..
-    > dput ppa:stromx-developers/stromx-stable stromx_<version>_source.changes
+    > dput ppa:stromx-developers/stromx-stable stromx_VERSION_source.changes
