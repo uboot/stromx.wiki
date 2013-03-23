@@ -17,7 +17,7 @@ To create a package from local source code on Launchpad a Debian source package 
 
 # Prepare the source code
 
-* Checkout the tag you want to publish (e.g. tag "0.1.0") from Github.
+* Check out the tag you want to publish (e.g. tag "0.1.0") from Github.
 
 # Create and upload the source package
 
