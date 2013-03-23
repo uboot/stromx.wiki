@@ -15,21 +15,21 @@ To create a package from local source code on Launchpad a Debian source package 
 * Enter your login data on the next page and login.
 * Paste the fingerprint of the new OpenPGP key into the field and push "Import key". You can get the fingerprint from the details of your key "My Personal Keys" in "Passwords and Keys".
 
-# Get the source code
+# Prepare the source code
 
-* Download source code of the branch "0.1.x" from Github as a *.zip or *.tar.gz archive.
-* Unpack the archive.
+* Checkout the branch "0.1.x" from Github.
+* Edit debian/changelog: Choose a version in the first line ("0.1.0rc1ubuntu1" in this example). If appropriate append a new line to the change log. Make sure that the changelog is signed with the e-mail address of your OpenPGP key. 
+
 
 # Create and upload the source package
 
 * Open a shell.
-* Change to the directory of the unpackad source archive.
+* Change to the project source directory.
 * Create the source package:
 
     > debuild -S
 
-* Edit debian/changelog:
+* Move up one directory and upload the source package to Launchpad:
 
-* Upload the source package to Launchpad:
-
+    > cd ..
     > dput ppa:stromx-developers/stromx-stable stromx_0.1.0rc1ubuntu1_source.changes
