@@ -17,7 +17,10 @@ To create a package from local source code on Launchpad a Debian source package 
 
 # Prepare the source code
 
-* Check out the tag or branch you want to publish (e.g. tag "0.1.0" or the branch "0.1.x") from Github.
+* Check out the tag or branch you want to publish (e.g. tag "0.1.0" or the branch "0.1.x") from Github:
+
+    > git clone https://github.com/uboot/stromx.git
+    > git checkout --track origin/0.1.0
 
 # Create and upload the source package
 
