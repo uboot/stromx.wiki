@@ -17,9 +17,7 @@ To create a package from local source code on Launchpad a Debian source package 
 
 # Prepare the source code
 
-* Checkout the branch "0.1.x" from Github.
-* Edit debian/changelog: Choose a version in the first line ("0.1.0rc1ubuntu1" in this example). If appropriate append a new line to the change log. Make sure that the changelog is signed with the e-mail address of your OpenPGP key. 
-
+* Checkout the tag you want to publish (e.g. tag "0.1.0") from Github.
 
 # Create and upload the source package
 
@@ -32,4 +30,4 @@ To create a package from local source code on Launchpad a Debian source package 
 * Move up one directory and upload the source package to Launchpad:
 
     > cd ..
-    > dput ppa:stromx-developers/stromx-stable stromx_0.1.0rc1ubuntu1_source.changes
+    > dput ppa:stromx-developers/stromx-stable stromx_<version>_source.changes
