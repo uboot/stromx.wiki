@@ -3,7 +3,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Adaptive Vision](http://www.adaptive-vision.com/en/)
 * [AutoVISION](http://www.microscan.com/en-us/products/machine-vision-systems/autovision-machine-vision-software.aspx)
 * [Charon Suite*](http://sourceforge.net/apps/trac/charon-suite/)
-* [Cognex](http://www.cognex.com/main.aspx?langtype=1031&locale=de)
+* [Cognex VisionPro](http://www.cognex.com/visionpro-machine-vision-software.aspx)
 * [GenICam](http://www.emva.org/cms/index.php?idcat=27)
 * [Harpia*](http://s2i.das.ufsc.br/harpia/en/home.html)
 * [intopii*](http://intopii.com/into/)
