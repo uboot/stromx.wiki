@@ -23,7 +23,7 @@ To create a package from local source code on Launchpad a Debian source package 
 
 * Check out the tag or branch you want to publish (e.g. tag "0.1.0" or the branch "0.1.x"):
 
-    > git checkout --track origin/0.1.0
+    > git checkout --track origin/0.1.x
 
 # Create and upload the source package
 
