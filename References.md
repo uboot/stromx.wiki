@@ -1,4 +1,4 @@
-The references given at the end of the page are an incomplete list of links to software for industrial imaging. They should help the reader to get an impression what software for industrial imaging exists and which problems it tries to solve.
+The references given at the end of the page are an incomplete list of links to software for industrial imaging. They should help the reader to get an impression what software packages for industrial imaging exists and which problems they try to solve.
 
 * [Adaptive Vision](http://www.adaptive-vision.com/en/)
 * [AutoVISION](http://www.microscan.com/en-us/products/machine-vision-systems/autovision-machine-vision-software.aspx)
