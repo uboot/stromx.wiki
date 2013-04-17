@@ -4,7 +4,7 @@ The _stromx_ project currently consists of two subprojects: _stromx_ and _stromx
 
 _Stromx_ is a framework for processing of data using a network of connected operators which can be executed in parallel using several threads. It is a shared library, i.e. a _.so_ file on Linux and a _.dll_ file on Windows. It has a C++ API which depends on no other library than the C++ standard libraries. Python bindings exist for a part of its API. _Stromx_ is released under the Apache 2.0 license which basically allows everybody to change it and use it in closed or open source software.
 
-The framework is referred to as the _core_ library. The operators which process data are _not_ part of the _core_ library. The _base_ library which is also part of the _stromx_ project contains a couple of simple image processing operators. Technically, the _base_ library and any other operator library which might appear in the future are shared libraries, i.e.  _.so_ or _.dll_ files.
+The framework is referred to as the _runtime_ library. It also contains a couple of operators for general data processing, with no dependeny on image specific data types and operations. The _example_ library which is also part of the _stromx_ project contains a couple of simple image processing operators. Technically, the _base_ library and any other operator library which might appear in the future are shared libraries, i.e.  _.so_ or _.dll_ files.
 
 The development of _stromx_ takes place at [github](http://github.com/uboot/stromx).
 
