@@ -6,6 +6,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Cognex VisionPro](http://www.cognex.com/visionpro-machine-vision-software.aspx)
 * [GenICam](http://www.emva.org/cms/index.php?idcat=27)
 * [Harpia*](http://s2i.das.ufsc.br/harpia/en/home.html)
+* [iceWing*](http://icewing.sourceforge.net)
 * [intopii*](http://intopii.com/into/)
 * [Matrox Imaging Library](http://www.matrox.com/imaging/en/products/software/mil/)
 * [MVTec HALCON](http://www.mvtec.com/halcon/)
