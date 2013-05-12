@@ -1,6 +1,6 @@
 # Status #
 
-All features required for version 0.1 have been implemented. It is still possible that some additional requirements arise during the development of _stromx-studio_ but things are looking quite good for now.
+Version 0.1 has been released. Currently version 0.2 is under development.
 
 # Version 0.1 #
 
@@ -11,8 +11,12 @@ All features required for version 0.1 have been implemented. It is still possibl
 * in short: provide everything which is required for the implementation of a GUI
 * GUI [stromx-studio](http://github.com/uboot/stromx-studio)
 
+# Version 0.2 #
+
+* operator wrapper for as many OpenCV functions as possible
+* support for visualization of data types arising from the OpenCV wrappers in stromx-studio
+* client/server operators
+
 # Further versions #
 
-* GUI: this was moved to the separate project 
-* basic operator library
-* check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel
+* check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel: this could be implemented in a class derived from OperatorKernel together with more utility functions which facilitate the creation of custom operators
