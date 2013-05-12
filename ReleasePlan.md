@@ -9,9 +9,10 @@ All features required for version 0.1 have been implemented. It is still possibl
 * some examples
 * documentation of public interface
 * in short: provide everything which is required for the implementation of a GUI
+* GUI [stromx-studio](http://github.com/uboot/stromx-studio)
 
 # Further versions #
 
-* GUI: this was moved to the separate project [stromx-studio](http://github.com/uboot/stromx-studio)
+* GUI: this was moved to the separate project 
 * basic operator library
 * check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel
