@@ -22,7 +22,7 @@ A descriptions of the how _stromx_ and _stromx-studio_ can currently be deployed
 An outline of the planned homepage of the _stromx_ project and a description of the necessary steps to access the web space provided by github.
 
 ### [[ReleasePlan]]
-A (very) short release plan for _stromx_.
+A short release plan for _stromx_.
 
 ### [[Todo]]
 Current list of todos.
