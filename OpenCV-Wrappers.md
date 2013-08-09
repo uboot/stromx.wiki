@@ -1,4 +1,6 @@
-# core
+## core
+
+### Operations on Arrays
 
 * abs
 * absdiff
@@ -8,3 +10,13 @@
 * bitwise_not
 * bitwise_or
 * bitwise_xor
+
+## imgproc
+
+### Image Filtering
+
+* bilateralFilter
+* blur
+* boxFilter
+* dilate
+* erode
