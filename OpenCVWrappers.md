@@ -49,3 +49,21 @@
 * integral
 * threshold
 * _watershed_
+
+### Histograms
+
+* calcHist: only one dimension, only uniform bins
+
+### Feature Detection
+
+* _Canny_
+* _cornerEigenValsAndVecs_
+* _cornerHarris_
+* _cornerMinEigenVal_
+* _cornerSubPix_
+* _goodFeaturesToTrack_
+* _HoughCircles_
+* _HoughLines_
+* _HoughLinesP_
+* _preCornerDetect_
+
