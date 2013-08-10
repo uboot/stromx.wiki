@@ -54,6 +54,26 @@
 
 * calcHist: only one dimension, only uniform bins
 
+### Structural Analysis and Shape Descriptors
+
+* _moments_: only for contours or also for images? how to treat moment structure?
+* _HuMoments_: how to treat moment structure?
+* _findContours_: requires list of data as data type
+* _drawContours_: draw a list of contours (as returned by findContours) or a single contour (as used by the functions below)? 
+* _approxPolyDP_
+* _arcLength_
+* _boundingRect_
+* _contourArea_
+* _convexHull_
+* _fitEllipse_
+* _fitLine_
+* _minAreaRect_: how to store a rotated rectangle?
+* _minEnclosingCircle_
+* _matchShapes_: only for contours or also for images?
+* _pointPolygonTest_: measure distance and/or simple check?
+
+
+
 ### Feature Detection
 
 * _Canny_
