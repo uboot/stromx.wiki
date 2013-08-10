@@ -45,7 +45,7 @@
 
 * adaptiveThreshold
 * distanceTransform
-* floodFill
+* floodFill: only single channel, no support for loDiff and upDiff
 * integral
 * threshold
 * _watershed_
