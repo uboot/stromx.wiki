@@ -31,3 +31,21 @@
 * Smooth
 * Sobel
 * Scharr
+
+### Geometric Image Transformations
+
+* _remap_
+* resize
+* warpAffine
+* warpPerspective
+* undistort
+* undistortPoints
+
+### Miscellaneous Image Transformations
+
+* adaptiveThreshold
+* distanceTransform
+* floodFill
+* integral
+* threshold
+* _watershed_
