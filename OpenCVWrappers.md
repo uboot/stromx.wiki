@@ -20,3 +20,14 @@
 * boxFilter
 * dilate
 * erode
+* _filter2D_
+* GaussianBlur
+* medianBlur
+* morphologyEx
+* Laplacian
+* pyrDown
+* pyrUp
+* _sepFilter2D_
+* Smooth
+* Sobel
+* Scharr
