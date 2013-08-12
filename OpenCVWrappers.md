@@ -87,3 +87,6 @@
 * _HoughLinesP_
 * _preCornerDetect_
 
+### Object Detection
+
+* _matchTemplate_
