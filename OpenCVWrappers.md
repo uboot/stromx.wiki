@@ -10,6 +10,25 @@
 * bitwise_not
 * bitwise_or
 * bitwise_xor
+* _compare_
+* _convertScaleAbs_
+* _dct_
+* _dft_
+* _divide_
+* _exp_
+* _flip_
+* _idct_
+* _idft_
+* _inRange_
+* _log_
+* _lut_: requires 256 parameter matrix
+* _max_
+* _mean_
+* _meanStdDev_
+* _merge_: for a fixed number of input arrays?
+* _min_
+
+### Drawing Functions
 
 ## imgproc
 
