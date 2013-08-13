@@ -27,8 +27,21 @@
 * _meanStdDev_
 * _merge_: for a fixed number of input arrays?
 * _min_
+* _multiply_
+* _perspectiveTransform_
+* _pow_
+* _randu_
+* _randn_
+* _repeat_
+* _scaleAdd_
+* _sqrt_
+* _subtract_
+* _sum_
+* _transform_
 
 ### Drawing Functions
+
+* _circle_
 
 ## imgproc
 
