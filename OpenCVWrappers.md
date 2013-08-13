@@ -114,9 +114,9 @@
 
 ### Feature Detection
 
-* _Canny_
-* _cornerHarris_
-* _cornerMinEigenVal_
+* Canny
+* cornerHarris
+* cornerMinEigenVal
 * _cornerSubPix_
 * _goodFeaturesToTrack_
 * _HoughCircles_
