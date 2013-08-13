@@ -115,7 +115,6 @@
 ### Feature Detection
 
 * _Canny_
-* _cornerEigenValsAndVecs_
 * _cornerHarris_
 * _cornerMinEigenVal_
 * _cornerSubPix_
