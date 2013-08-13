@@ -42,6 +42,12 @@
 ### Drawing Functions
 
 * _circle_
+* _ellipse_
+* _fillConvexPoly_
+* _fillPoly_
+* _line_
+* _rectangle_
+* _polylines_: requires list of data as data type, or support only one line
 
 ## imgproc
 
