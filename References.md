@@ -2,6 +2,7 @@ The references given at the end of the page are an incomplete list of links to s
 
 * [Adaptive Vision](http://www.adaptive-vision.com/en/)
 * [AutoVISION](http://www.microscan.com/en-us/products/machine-vision-systems/autovision-machine-vision-software.aspx)
+* [Cassandra Studio](http://www.cassandra-vision.com/)
 * [Charon Suite*](http://sourceforge.net/apps/trac/charon-suite/)
 * [Cognex VisionPro](http://www.cognex.com/visionpro-machine-vision-software.aspx)
 * [GenICam](http://www.emva.org/cms/index.php?idcat=27)
@@ -17,6 +18,5 @@ The references given at the end of the page are an incomplete list of links to s
 * [VisionApplication*](http://codingteam.net/project/visionapplication)
 * [VisionServer](http://www.visionserverframework.com/)
 * [Vision2u](http://vision2u.de/index_en.html)
-* [Cassandra Studio](http://www.cassandra-vision.com/)
 
 \* open source license
