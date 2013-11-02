@@ -15,7 +15,7 @@ Version 0.1 has been released. Currently version 0.2 is under development.
 
 * operator wrapper for as many OpenCV functions as possible (using a Python scripts which automatically generates the operator sources from an intermediate description)
 * support for visualization of data types arising from the OpenCV wrappers in stromx-studio
-* format for HTML documentation of operators and data types
+* define an XML format for the documentation of operators and data types
 
 # Further versions #
 
