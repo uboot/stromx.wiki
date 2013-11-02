@@ -1,6 +1,6 @@
 # Necessary
 
-* specify documentation format
+* **DONE** [specify documentation format]
 * **DONE** [document ownership in operator and stream interface]
 * **DONE** [Step property in **NumericParameter**]
 * **DONE** [implement Camera operator based on _OpenCV_]
