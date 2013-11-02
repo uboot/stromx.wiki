@@ -21,5 +21,6 @@ Version 0.1 has been released. Currently version 0.2 is under development.
 
 * client/server operators
 * display the HTML documentation in stromx-studio
-* check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel: this could be implemented in a class derived from OperatorKernel together with more utility functions which facilitate the creation of custom operators
 * web interface to control a remote stream ("smart camera")
+* store some stromx-studio data in stream XML (uninitialzed operators, operator positions, thread colors)
+* check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel: this could be implemented in a class derived from OperatorKernel together with more utility functions which facilitate the creation of custom operators
