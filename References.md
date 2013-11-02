@@ -17,5 +17,6 @@ The references given at the end of the page are an incomplete list of links to s
 * [VisionApplication*](http://codingteam.net/project/visionapplication)
 * [VisionServer](http://www.visionserverframework.com/)
 * [Vision2u](http://vision2u.de/index_en.html)
+* [Cassandra Studio](http://www.cassandra-vision.com/)
 
 \* open source license
