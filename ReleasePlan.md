@@ -15,11 +15,11 @@ Version 0.1 has been released. Currently version 0.2 is under development.
 
 * operator wrapper for as many OpenCV functions as possible (using a Python scripts which automatically generates the operator sources from an intermediate description)
 * support for visualization of data types arising from the OpenCV wrappers in stromx-studio
-* client/server operators
 * format for HTML documentation of operators and data types
-* display the HTML documentation in stromx-studio
 
 # Further versions #
 
+* client/server operators
+* display the HTML documentation in stromx-studio
 * check parameter values (minimum, maximum, legal enum value) before passing them to the OperatorKernel: this could be implemented in a class derived from OperatorKernel together with more utility functions which facilitate the creation of custom operators
 * web interface to control a remote stream ("smart camera")
