@@ -26,7 +26,7 @@ Packages for [Raspbian](http://www.raspbian.org/) can be build from the source o
     > dpgk-source -x stromx*.dsc
 
    to unpack the source package.
-* Install all build dependencies as stated in the debian/control. Alternatively, this [guide](http://www.debian.org/doc/manuals/apt-howto/ch-sourcehandling.en.html) recommends running apt-get build-dep package to get all dependencies.
+* Install all build dependencies as stated in the `debian/control` file. Alternatively, this [guide](http://www.debian.org/doc/manuals/apt-howto/ch-sourcehandling.en.html) recommends running `apt-get build-dep stromx*.dsc` to get all dependencies.
 * Enter the source directory and build the Debian package:
 
     > dpkg-buildpackage -rfakeroot -uc -b
