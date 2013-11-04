@@ -19,6 +19,14 @@ The packages on Launchpad are rebuild automatically rebuilt when the sources in 
 
 For packages which are built from a source version other than the git master a Debian source package has to be uploaded manually to Launchpad. This is explained here: [[LaunchpadSourcePackages]].
 
+Packages for [Raspbian](http://www.raspbian.org/) can be build from the source on the target system, i.e. on a Raspberry Pi.
+*  Download or clone the source tree from this Github repository OR
+*  Download the Debian source package from Launchpad and run
+
+    > dpgk-source -x stromx*.dsc
+
+   to unpack the source package.
+
 # Windows installer
 
 In the long run Windows installer packages for both for tagged versions of _stromx_ and _stromx-studio_ should be available at github. It should also be possible to build these installers from the sources with as little prerequisites as possible such that frequent building and testing of Windows versions becomes feasible. However, as building on Windows is currently problematic the following steps are proposed:
