@@ -17,7 +17,7 @@ The packages on Launchpad are rebuild automatically rebuilt when the sources in 
     > osc service remoterun home:matzfuchs stromx
     > osc service remoterun home:matzfuchs stromx-studio
 
-For packages which are built from a source version other than the git master a Debian source package has to be uploaded manually to Launchpad.
+For packages which are built from a source version other than the git master a Debian source package has to be uploaded manually to Launchpad. This is explained (here)[LaunchpadSourcePackages].
 
 # Windows installer
 
