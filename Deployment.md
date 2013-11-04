@@ -12,12 +12,18 @@ It is planned to provide compressed archives containing the source code of tagge
 
 Very first packages for [_OpenSUSE_](https://build.opensuse.org/project/show?project=home%3Amatzfuchs) and [_Ubuntu_](https://launchpad.net/~stromx-developers/+archive/packages) exist. It is planned to provide a complete set of packages (i.e. _stromx_ and _stromx-studio_) for _Fedora_ and _Ubuntu_ and to recompile them frequently with the current source code. In addition, versioned packages should be made available.
 
+## OpenSUSE
+
 The packages on Launchpad are rebuild automatically rebuilt when the sources in the git repository change. To trigger a source update and a rebuild on openSUSE Build Service use the following command:
 
     > osc service remoterun home:matzfuchs stromx
     > osc service remoterun home:matzfuchs stromx-studio
 
+## Launchpad
+
 For packages which are built from a source version other than the git master a Debian source package has to be uploaded manually to Launchpad. This is explained here: [[LaunchpadSourcePackages]].
+
+## Raspbian
 
 Packages for [Raspbian](http://www.raspbian.org/) can be build from the source on the target system, i.e. on a Raspberry Pi.
 *  Download or clone the source tree from this Github repository OR
