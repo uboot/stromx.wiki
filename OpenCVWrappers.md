@@ -82,6 +82,7 @@
 ### Miscellaneous Image Transformations
 
 * adaptiveThreshold
+* _cvtColor_
 * distanceTransform
 * floodFill: only single channel, no support for loDiff and upDiff
 * integral
