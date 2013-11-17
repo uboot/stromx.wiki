@@ -53,5 +53,5 @@ The differences between the simple and the out-of-source on Windows are the same
 
 The following tests fail on Windows on our test system for good reasons:
 
-* `XmlWriterTest::testWriteNoAccess()` (the test *is* allowed to access /)
-* `ZipFileOutputTest::testNoAccess()` (the test *is* allowed to access /)
+* `XmlWriterTest::testWriteNoAccess()` (the test *is* allowed to write to /)
+* `ZipFileOutputTest::testNoAccess()` (the test *is* allowed to write to /)
