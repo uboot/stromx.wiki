@@ -50,3 +50,8 @@ The differences between the simple and the out-of-source on Windows are the same
 * Generate the build files. This creates a Visual Studio solution file in the build directory.
 * Open the solution with Visual Studio and build the solution.
 * Manually build the _INSTALL_ project to install _stromx_.
+
+The following tests fail on Windows on our test system for good reasons:
+
+* `XmlWriterTest::testWriteNoAccess()` (the test *is* allowed to access /)
+* `ZipFileOutputTest::testNoAccess()` (the test *is* allowed to access /)
