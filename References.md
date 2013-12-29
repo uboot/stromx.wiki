@@ -5,6 +5,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Cassandra Studio](http://www.cassandra-vision.com/)
 * [Charon Suite*](http://sourceforge.net/apps/trac/charon-suite/)
 * [Cognex VisionPro](http://www.cognex.com/visionpro-machine-vision-software.aspx)
+* [Datalogic Impact](http://www.datalogic.com/deu/produkte/industrial-automation/industriellen-bildverarbeitung/impact-software-pd-605.html)
 * [GenICam](http://www.emva.org/cms/index.php?idcat=27)
 * [Harpia*](http://s2i.das.ufsc.br/harpia/en/home.html)
 * [iceWing*](http://icewing.sourceforge.net)
