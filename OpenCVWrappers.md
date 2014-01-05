@@ -122,7 +122,7 @@
 * _goodFeaturesToTrack_
 * _HoughCircles_
 * _HoughLines_
-* _HoughLinesP_
+* HoughLinesP
 * _preCornerDetect_
 
 ### Object Detection
