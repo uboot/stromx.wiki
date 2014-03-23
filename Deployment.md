@@ -40,8 +40,14 @@ Packages for [Raspbian](http://www.raspbian.org/) can be build from the source o
 
 # Windows installer
 
-In the long run Windows installer packages for both for tagged versions of _stromx_ and _stromx-studio_ should be available at github. It should also be possible to build these installers from the sources with as little prerequisites as possible such that frequent building and testing of Windows versions becomes feasible. However, as building on Windows is currently problematic the following steps are proposed:
+In the long run Windows installer packages for both for tagged versions of _stromx_ and _stromx-studio_ should be available at github. It should also be possible to build these installers from the sources with as little prerequisites as possible such that frequent building and testing of Windows versions becomes feasible. Currently, only an installer package for stromx-studio is available. To build it follow the steps below:
 
+* Install the [WiX Toolset](http://wix.codeplex.com/).
+* Create an installation directory which contains all necessary 3rd party DLLs. These are listed in the file `wix/stromx-studio.wxs`.
 * Build both projects on Windows. This requires building all prerequisites for which no precompiled binaries can be found.
-* Build a installer (using [WiX](http://wix.codeplex.com/)) from the result which installs _stromx_ and _stromx-studio_ together with the required DLLs. Move all required configuration files to source control and write a short documentation on how to create the installer (the more automatic the process is, e.g. by using cmake, the shorter the documentation). Now everybody should be able to either use the prebuilt binaries or build them themselves. A combined installer for both _stromx_ and _stromx-studio_ might be a good choice.
-* Consider checking in the source code of third party libraries which are difficult to compile such as _libzip_ and _cppunit_ in the _stromx_ repository (e.g. subdirectory `3rdparty/`) and integrate them in the _cmake_ build. This should make it easier to compile the project on Windows. On Linux it is of course preferable to use the packages provided by the distribution instead of manually compiling any dependencies.
+* Install both projects into to the common installation directory using the _INSTALL_ targets of the respective Visual Studio solutions.
+* Copy the file `wix/stromx-studio.wxs` to the installation directory.
+* Enter the installation directory and build the MSI package:
+
+    > candle stromx-studio.wxs
+    > light stromx-studio.wixobj
