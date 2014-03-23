@@ -47,7 +47,8 @@ In the long run Windows installer packages for both for tagged versions of _stro
 * Build both projects on Windows. This requires building all prerequisites for which no precompiled binaries can be found.
 * Install both projects into to the common installation directory using the _INSTALL_ targets of the respective Visual Studio solutions.
 * Copy the file `wix/stromx-studio.wxs` to the installation directory.
-* Enter the installation directory and build the MSI package:
 
-    candle stromx-studio.wxs
-    light stromx-studio.wixobj
+To build an *.msi installer package, open a Windows shell and enter the installation directory:
+
+    > candle stromx-studio.wxs
+    > light stromx-studio.wixobj
