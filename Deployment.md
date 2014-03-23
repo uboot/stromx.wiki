@@ -49,5 +49,5 @@ In the long run Windows installer packages for both for tagged versions of _stro
 * Copy the file `wix/stromx-studio.wxs` to the installation directory.
 * Enter the installation directory and build the MSI package:
 
-    > candle stromx-studio.wxs
-    > light stromx-studio.wixobj
+    candle stromx-studio.wxs
+    light stromx-studio.wixobj
