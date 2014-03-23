@@ -48,7 +48,7 @@ In the long run Windows installer packages for both for tagged versions of _stro
 * Install both projects into to the common installation directory using the _INSTALL_ targets of the respective Visual Studio solutions.
 * Copy the file `wix/stromx-studio.wxs` to the installation directory.
 
-To build an *.msi installer package, open a Windows shell and enter the installation directory:
+To build an *.msi installer package, open a Windows shell. Enter the installation directory and execute the following commands:
 
     > candle stromx-studio.wxs
     > light stromx-studio.wixobj
