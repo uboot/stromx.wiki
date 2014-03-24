@@ -32,8 +32,9 @@ Packages for [Raspbian](http://www.raspbian.org/) can be build from the source o
     > dpgk-source -x stromx*.dsc
 
    to unpack the source package.
-* Adapt the Debian changelog to Raspian:
-    > stromx(-studio) (0.x.yraspbian1) wheezy, urgency = low
+* Adapt the Debian changelog to Raspian, e.g.:
+
+    > stromx (0.3.0raspbian1) wheezy, urgency = low
 
 * Install all build dependencies as stated in the `debian/control` file. Alternatively, this [guide](http://www.debian.org/doc/manuals/apt-howto/ch-sourcehandling.en.html) recommends running `apt-get build-dep stromx*.dsc` to get all dependencies.
 * Enter the source directory and build the Debian package:
