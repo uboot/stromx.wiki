@@ -10,6 +10,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Harpia*](http://s2i.das.ufsc.br/harpia/en/home.html)
 * [iceWing*](http://icewing.sourceforge.net)
 * [intopii*](http://intopii.com/into/)
+* [Matrix Design Assistant](http://www.matrox.com/imaging/de/products/smart_cameras/iris_gt/development/)
 * [Matrox Imaging Library](http://www.matrox.com/imaging/en/products/software/mil/)
 * [MVTec HALCON](http://www.mvtec.com/halcon/)
 * [QVision*](http://qvision.sourceforge.net/)
