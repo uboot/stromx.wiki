@@ -22,7 +22,7 @@ The recommend tools are mainly for development and design (the UML tool) and are
 * _python_: Download using the package manager of your distribution.
 
 ## Prerequisites for _stromx-studio_
-* _Qt4_: Download using the package manager of your distribution.
+* _Qt4_ or _Qt5_: Download using the package manager of your distribution.
 
 ## Recommended tools
 * _Visual Paradigm for UML_: Download the free community edition for Linux [here](http://www.visual-paradigm.com/download/vpuml.jsp?edition=ce).
