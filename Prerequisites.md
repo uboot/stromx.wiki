@@ -1,6 +1,6 @@
 This page outlines the necessary and recommended prerequisites for the development of _stromx_ and _stromx-studio_ on Linux and Windows.
 
- _Stromx_ relies on several third-party libraries for its full functionality. However, the build the _core_ library only _boost++_ is necessary. To get serialization support in the _runtime_ library _xercesc_ and _libzip_ are additionally required. The _cv*_ libraries provide image processing operators and rely on _opencv_. The Python bindings of _stromx_ require a Python distribution. Finally, _cppunit_ is needed to build the unit tests_.
+ _Stromx_ relies on several third-party libraries for its full functionality. However, the build the _core_ library only _boost++_ is necessary. To get serialization support in the _runtime_ library _xercesc_ and _libzip_ are additionally required. The _cv*_ libraries provide image processing operators and rely on _opencv_. The Python bindings of _stromx_ require a Python distribution. Finally, _cppunit_ is needed to build the unit tests.
 
 _Stromx-studio_ depends only on the _runtime_ library of _stromx_ and _Qt_.  The _cv*_ libraries and hence _opencv_ are not required but it is much more fun if they are available. However, the version of _stromx_ _runtime_ used together with _stromx-studio_ must support serialization, i.e. it must have been compiled and linked against _xercesc_ and _libzip_.
 
