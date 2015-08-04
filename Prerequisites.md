@@ -1,10 +1,10 @@
 This page outlines the necessary and recommended prerequisites for the development of _stromx_ and _stromx-studio_ on Linux and Windows.
 
- _Stromx_ relies on several third-party libraries for its full functionality. However, the build the _core_ library only _boost++_ is necessary. To get serialization support in the _core_ library _xercesc_ and _libzip_ are additionally required. The _base_ library provides some image processing operators and relies on _opencv_. The Python bindings of _stromx_ require a Python distribution. Finally, _cppunit_ is needed to build the unit tests of _core_ and _base_.
+ _Stromx_ relies on several third-party libraries for its full functionality. However, the build the _core_ library only _boost++_ is necessary. To get serialization support in the _runtime_ library _xercesc_ and _libzip_ are additionally required. The _cv*_ libraries provide image processing operators and rely on _opencv_. The Python bindings of _stromx_ require a Python distribution. Finally, _cppunit_ is needed to build the unit tests_.
 
-_Stromx-studio_ depends only on the _core_ library of _stromx_ and _Qt4_.  The _base_ library and hence _opencv_ are not required but it is much more fun if they are available. However, the version of _stromx_ _core_ used together with _stromx-studio_ must support serialization, i.e. it must have been compiled and linked against _xercesc_ and _libzip_.
+_Stromx-studio_ depends only on the _runtime_ library of _stromx_ and _Qt_.  The _cv*_ libraries and hence _opencv_ are not required but it is much more fun if they are available. However, the version of _stromx_ _runtime_ used together with _stromx-studio_ must support serialization, i.e. it must have been compiled and linked against _xercesc_ and _libzip_.
 
-The recommend tools are mainly for development and design (the UML tool) and are _not_ required to build either _stromx_ or _stromx-studio_.
+The recommended tools are mainly for development and design (the UML tool) and are _not_ required to build either _stromx_ or _stromx-studio_.
 
 # Linux
 
@@ -25,7 +25,7 @@ The recommend tools are mainly for development and design (the UML tool) and are
 * _Qt4_ or _Qt5_: Download using the package manager of your distribution.
 
 ## Recommended tools
-* _Visual Paradigm for UML_: Download the free community edition for Linux [here](http://www.visual-paradigm.com/download/vpuml.jsp?edition=ce).
+* _Visual Paradigm for UML_: Download the free community edition for Linux [here](http://www.visual-paradigm.com/download/).
 * _KDevelop4_: Download using the package manager of your distribution.
 * _Eclipse_ is an alternative to using KDevelop4: Download using the package manager of your distribution and consider [this manual](http://www.cmake.org/Wiki/Eclipse_CDT4_Generator) to import the project.
 
@@ -48,10 +48,10 @@ The recommend tools are mainly for development and design (the UML tool) and are
 * _python_: Download (version 2.7 has been tested) (here)[http://www.python.org/getit/].
 
 ## Prerequisites for _stromx-studio_
-* _Qt4_: Download [here](http://qt.nokia.com/downloads) for your version of Visual Studio.
+* _Qt4_ or _Qt5_: Download [here](https://www.qt.io/download/) for your version of Visual Studio.
 
 ## Recommended tools
-* _Visual Paradigm for UML_: Download the free community edition for Windows [here](http://www.visual-paradigm.com/download/vpuml.jsp?edition=ce).
+* _Visual Paradigm for UML_: Download the free community edition for Windows [here](http://www.visual-paradigm.com/download/).
 
 ## Configuration
 * Set the environment variable **BOOST_ROOT**.
