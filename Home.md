@@ -12,9 +12,6 @@ A short description of the build process for Linux and Windows.
 ### [[Deployment]]
 A descriptions of the how _stromx_ and _stromx-studio_ can currently be deployed and which possibilities of obtaining and using them are planned in the future.
 
-### [[Todo]]
-Current list of todos.
-
 ### [[Links]]
 Some useful links to information about _git_, unit testing, _boost++_ etc.
 
