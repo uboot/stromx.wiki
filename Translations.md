@@ -1,1 +1,1 @@
-Create translations for library texts.
+https://en.wikipedia.org/wiki/Gettext
