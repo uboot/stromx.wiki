@@ -1,1 +1,1 @@
-Create translations for library texts:
+Create translations for library texts.
