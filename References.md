@@ -14,6 +14,7 @@ The references given at the end of the page are an incomplete list of links to s
 * [Matrox Imaging Library](http://www.matrox.com/imaging/en/products/software/mil/)
 * [MeVisLab](http://www.mevislab.de/)
 * [MVTec HALCON](http://www.mvtec.com/halcon/)
+* [Node-RED](http://nodered.org/)
 * [QVision*](http://qvision.sourceforge.net/)
 * [RTMaps] (http://www.intempora.com/products/rtmaps-software/overview.html)
 * [Stemmer Common Vision Blox](http://www.commonvisionblox.de/de/pages/service/download.php?file=en_DE-Common-Vision-Blox-CVB-The-Machine-Vision-Operating-System-CVB01-200903.pdf)
