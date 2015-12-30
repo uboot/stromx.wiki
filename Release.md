@@ -18,6 +18,14 @@ Increase version in the following files:
     debian/changelog
     rpm/stromx.spec
 
+## Launchpad
+
+Import the new branch, change the recipe `stromx-stable`.
+
+## OpenSUSE build service
+
+Update `revision` and `versionprefix` of `_service` in `stromx-stable`. Update `versionprefix` of `_service` in `matzfuchs`.
+
 
 
 
