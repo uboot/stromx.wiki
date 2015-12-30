@@ -2,15 +2,15 @@
 
 ## Git
 
-    git branch --checkout 0.x.y
+Create release branch:
 
-## On branch
+    git branch --checkout 0.x.y
 
 Update `rpm/stromx.changes`.
 
     git push github 0.x.y
 
-## On master
+Change to master:
 
     git checkout master
 
@@ -26,7 +26,7 @@ Import the new branch, change the recipe `stromx-stable`.
 
 ## OpenSUSE build service
 
-Update `revision` and `versionprefix` of `_service` in `stromx-stable`. Update `versionprefix` of `_service` in `matzfuchs`.
+Update `revision` and `versionprefix` of `_service` in `stromx-stable`. If necessary update the `versionprefix` of `_service` in `matzfuchs` to the version following `0.x.y`.
 
 ## Github
 
