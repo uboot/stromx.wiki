@@ -6,7 +6,7 @@ Create release branch:
 
     git branch --checkout 0.x.y
 
-Update `rpm/stromx.changes`.
+Update `rpm/stromx.changes` and `debian/changelog`.
 
     git push github 0.x.y
 
